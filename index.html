@@ -130,7 +130,10 @@ section.band{background:var(--band)}
 @media (max-width:900px){.msg{grid-template-columns:1fr}.plate{aspect-ratio:16/10}}
 
 /* 事業 */
-.biz{display:grid;grid-template-columns:repeat(2,1fr);gap:24px;margin-top:64px}
+.biz{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:64px}
+.biz article .no{color:var(--acc,var(--gold))}.biz article h3{border-bottom:3px solid var(--acc,transparent);padding-bottom:6px;justify-self:start}.biz article.ax1{--acc:#1E3A5F}.biz article.ax2{--acc:#2E5E4E}.biz article.ax3{--acc:#5B3F8C}
+.lead{margin-top:48px;background:#fff;border:1px solid var(--line);border-left:6px solid #AA2E26;padding:28px 34px;display:grid;grid-template-columns:auto 1fr;gap:6px 22px;align-items:baseline}.lead .no{font-family:var(--f-en);font-style:italic;font-size:2.4rem;color:#AA2E26;line-height:1;grid-row:span 2}.lead h3{font-size:1.32rem;letter-spacing:.12em}.lead p{font-size:.9rem;color:var(--ink-3);margin:0}.lead+.biz{margin-top:24px}
+.other{margin-top:24px;border:1px solid var(--line-2);border-top:4px solid #D16D8A;padding:26px 30px;display:grid;gap:14px}.other .hd{display:flex;gap:14px;align-items:baseline}.other .hd .no{font-family:var(--f-en);font-style:italic;font-size:1.6rem;color:#D16D8A}.other .hd b{font-family:var(--f-display);font-weight:600;letter-spacing:.12em}.other ul{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;list-style:none;margin:0;padding:0}.other li{display:grid;gap:4px}.other li b{font-size:.95rem;letter-spacing:.08em}.other li span{font-size:.86rem;color:var(--ink-3)}@media (max-width:960px){.other ul{grid-template-columns:1fr}}
 .biz article{position:relative;background:#fff;border:1px solid var(--line);padding:42px 34px 38px;display:grid;gap:16px;align-content:start;transition:transform .6s var(--ease),box-shadow .6s var(--ease)}
 .biz article::before{content:"";position:absolute;left:0;top:0;width:100%;height:2px;background:var(--gold);transform:scaleX(0);transform-origin:left;transition:transform .7s var(--ease)}
 .biz article:hover{transform:translateY(-6px);box-shadow:0 22px 48px -28px rgba(28,34,48,.35)}
@@ -141,7 +144,7 @@ section.band{background:var(--band)}
 .biz ul{list-style:none;margin:8px 0 0;padding:0;display:grid;gap:18px;border-top:1px solid var(--line);padding-top:22px}
 .biz li b{display:block;font-weight:500;font-size:.95rem}
 .biz li span{display:block;font-size:.84rem;color:var(--ink-3);line-height:1.95;margin-top:4px}
-@media (max-width:960px){.biz{grid-template-columns:1fr}}
+@media (max-width:1100px){.biz{grid-template-columns:1fr}}
 .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:40px}.stats div{background:var(--night-2);color:var(--on);padding:22px 26px;display:grid;gap:4px}.stats b{font-family:var(--f-display);font-size:clamp(2rem,4vw,2.8rem);font-weight:700;line-height:1.15;letter-spacing:.02em}.stats span{font-size:.8rem;letter-spacing:.06em}
 @media (max-width:700px){.stats{grid-template-columns:1fr}}
 .own{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:24px}
@@ -314,40 +317,30 @@ footer small{font-family:var(--f-en);letter-spacing:.2em;font-size:.8rem}
   <div class="wrap">
     <p class="kicker rv"><small>03</small> Business</p>
     <h2 class="h2 rv d1">事業内容</h2>
-    <p class="subtxt rv d1">住まいと医療の二つの節目で、判断の材料を一枚にまとめます。</p>
+    <p class="subtxt rv d1">訪問マッサージと、医療・不動産・事業づくりの三つで、判断の材料を一枚にまとめます。</p>
+    <div class="lead rv"><span class="no">01</span><h3>訪問マッサージ｜木更津・君津</h3><p>千葉県（木更津・君津）で2026年12月1日に開設。医療保険が使えます（医師の同意が必要です）。</p></div>
     <div class="biz">
-      <article class="rv"><div class="ph" style="background-image:url(img/biz1.jpg)" role="img" aria-label="クリニックの待合"></div><span class="no">01</span><h3>医療の開業・承継</h3><span class="for">医院・クリニック／施術所・サロン・教室</span>
+      <article class="rv ax1"><div class="ph" style="background-image:url(img/biz1.jpg)" role="img" aria-label="クリニックの待合"></div><span class="no">02</span><h3>医療｜開業・承継</h3><span class="for">医院・クリニック／施術所・サロン・教室</span>
         <ul><li><b>診療圏レポート</b><span>候補地で患者さんがどのくらい来そうかを、人口・競合・通院の動線で一枚に。</span></li>
-        <li><b>時短の計測</b><span>カルテ入力・請求・予約の手間を現場で計り、どこを直すと時間が戻るかを示します。</span></li>
         <li><b>開業の整理</b><span>相場・お客さま・料金・届け出の順番を、開業日から逆算した工程表と一緒に。</span></li></ul></article>
-      <article class="rv d1"><div class="ph" style="background-image:url(img/biz2.jpg)" role="img" aria-label="住宅街の通り"></div><span class="no">02</span><h3>住まいと土地の<br>調査・企画</h3><span class="for">実家・住み替え・相続・空き家</span>
+      <article class="rv d1 ax2"><div class="ph" style="background-image:url(img/biz2.jpg)" role="img" aria-label="住宅街の通り"></div><span class="no">03</span><h3>不動産｜売る・買う・相続</h3><span class="for">実家・住み替え・相続・空き家</span>
         <ul><li><b>査定ノート</b><span>「売る・貸す・持つ」の三案を、成約事例と手残りで横に並べます。提示された価格の検算にも。</span></li>
-        <li><b>空き家・古家の段取り</b><span>片付け・解体・登記・境界。何から決めればよいかを一枚に。売買・賃貸は免許のある提携先をご紹介します。</span></li></ul></article>
+        <li><b>空き家・古家の段取り</b><span>片付け・解体・登記・境界。何から決めればよいかを一枚に。売買・賃貸は免許のある提携先をご紹介します。</span></li>
+        <li><b>賃貸住宅の保有・運営</b><span>自社でも保有し、運営しています。調べて決める仕事を、自分たちの資産でも続けています。</span></li></ul></article>
+      <article class="rv d2 ax3"><div class="ph" style="background-image:url(img/biz3.jpg)" role="img" aria-label="机の上の電卓と書類"></div><span class="no">04</span><h3>事業づくり｜独立・AI</h3><span class="for">医院・施術所・小さな会社</span>
+        <ul><li><b>時短の計測</b><span>カルテ入力・請求・予約の手間を現場で計り、どこを直すと時間が戻るかを示します。</span></li>
+        <li><b>仕組みで減らす</b><span>入力を機器と仕組みで減らします。自分たちの会社で先に使い、効いたものだけをお渡しします。</span></li>
+        <li><b>これまでの事業</b><span>会社員のせどりから始め、自社商品（OEM）・不動産の保有・医療不動産の営業を経て独立。うまくいかなかったことも、判断の材料にしています。</span></li></ul></article>
     </div>
-    <div class="own">
-      <div class="rv"><b>賃貸住宅の保有・運営</b><span>自社で保有し、運営しています。調べて決める仕事を、自分たちの資産でも続けています。</span></div>
-      <div class="rv d1"><b>訪問マッサージ</b><span>千葉県（木更津・君津）で2026年12月1日に開設。医療保険が使えます（医師の同意が必要です）。</span></div>
-    </div>
-  </div>
-</section>
-
-<section class="sec band" id="process">
-  <div class="wrap">
-    <p class="kicker rv"><small>04</small> Flow</p>
-    <h2 class="h2 rv d1">ご相談の流れ</h2>
-    <div class="flow">
-      <div class="rv"><h3>ご相談</h3><p>まずはお話をうかがいます。メールでも構いません。</p></div>
-      <div class="rv d1"><h3>調べる</h3><p>登記・現地・計測・数字を、先に自分たちで確かめます。</p></div>
-      <div class="rv d2"><h3>地図で返す</h3><p>選べる道を二つと、それぞれの結果と期限をA4一枚に。</p></div>
-      <div class="rv d3"><h3>決めて、伴走</h3><p>決めるのはご本人です。続ける場合だけ、条件を書面にして伴走します。</p></div>
-    </div>
-    <div class="promise rv"><span class="en">Our promise</span><p>費用がかかるお仕事は、始める前に条件を一枚の書面にしてお渡しし、途中で変えることはありません。</p></div>
+    <div class="other rv"><div class="hd"><span class="no">05</span><b>その他</b></div>
+      <ul><li><b>物販</b><span>韓国向けの輸出と国内の販売を、少ない人数と仕組みで続けています。</span></li>
+      <li><b>マイル・ポイント</b><span>仕事の支払いを、旅とポイントに変える回し方を自分たちで試しています。</span></li></ul></div>
   </div>
 </section>
 
 <section class="sec" id="cases">
   <div class="wrap">
-    <p class="kicker rv"><small>05</small> Cases</p>
+    <p class="kicker rv"><small>04</small> Cases</p>
     <h2 class="h2 rv d1">実例</h2>
     <p class="subtxt rv d1">お名前・所在・金額は載せていません。経緯は、関わった方のご了承の範囲で<a href="#column">コラム</a>に書いています。</p>
     <div class="stats rv d1">
@@ -363,6 +356,20 @@ footer small{font-family:var(--f-en);letter-spacing:.2em;font-size:.8rem}
       <article class="rv d2"><span class="tag">HOUSE — CHIBA</span><h3>戸建の「売る・持つ」を決める</h3>
         <dl><dt>取り組み</dt><dd>複数の買取価格を横に並べて比べ、売り出しの価格と期限を決めました。</dd><dt>成果</dt><dd>売却の段取りまで進みました。</dd></dl></article>
     </div>
+  </div>
+</section>
+
+<section class="sec band" id="process">
+  <div class="wrap">
+    <p class="kicker rv"><small>05</small> Flow</p>
+    <h2 class="h2 rv d1">ご相談の流れ</h2>
+    <div class="flow">
+      <div class="rv"><h3>ご相談</h3><p>まずはお話をうかがいます。メールでも構いません。</p></div>
+      <div class="rv d1"><h3>調べる</h3><p>登記・現地・計測・数字を、先に自分たちで確かめます。</p></div>
+      <div class="rv d2"><h3>地図で返す</h3><p>選べる道を二つと、それぞれの結果と期限をA4一枚に。</p></div>
+      <div class="rv d3"><h3>決めて、伴走</h3><p>決めるのはご本人です。続ける場合だけ、条件を書面にして伴走します。</p></div>
+    </div>
+    <div class="promise rv"><span class="en">Our promise</span><p>費用がかかるお仕事は、始める前に条件を一枚の書面にしてお渡しし、途中で変えることはありません。</p></div>
   </div>
 </section>
 
@@ -393,7 +400,7 @@ footer small{font-family:var(--f-en);letter-spacing:.2em;font-size:.8rem}
         <tr><th>代表者</th><td>代表取締役　菊池</td></tr>
         <tr><th>所在地</th><td>東京都江東区</td></tr>
         <tr><th>拠点</th><td>東京・千葉</td></tr>
-        <tr><th>事業内容</th><td>住まいと土地の調査・企画／医療の開業・承継の支援／賃貸住宅の保有・運営／訪問マッサージ（医療保険・加盟店）</td></tr>
+        <tr><th>事業内容</th><td>医療の開業・承継の支援／住まいと土地の調査・企画／事業づくり（業務の時短・AI）／賃貸住宅の保有・運営／訪問マッサージ（医療保険・加盟店）／物販</td></tr>
         <tr><th>お問い合わせ</th><td><a href="mailto:ec-seller@kikuchi-hd.net">ec-seller@kikuchi-hd.net</a></td></tr>
       </tbody></table>
       <ol class="hist rv d1">
@@ -439,8 +446,8 @@ footer small{font-family:var(--f-en);letter-spacing:.2em;font-size:.8rem}
     <div class="contact">
       <div class="say rv">
         <h3>「売る？ 貸す？ 開く？」が<br>決まらないなら。</h3>
-        <p>家・土地のご相談は、LINEでも受け付けています。友だち追加のあと、下のメニューからお選びください。医療・開業のご相談は、右の文面をコピーして、メールでお送りください。3営業日以内にお返事します。</p>
-        <div class="cta"><a class="btn" href="https://line.me/R/ti/p/%40556nywdk" target="_blank" rel="noopener">家・土地はLINEでご相談<span class="ar"></span></a><a class="btn" href="#t2">メールの文面へ<span class="ar"></span></a></div>
+        <p>ご相談は、LINEでも受け付けています。友だち追加のあと、下のメニューの「訪問マッサージ」「医療」「不動産」「事業づくり」からお選びください。メールの場合は、右の文面をコピーしてお送りください。3営業日以内にお返事します。</p>
+        <div class="cta"><a class="btn" href="https://line.me/R/ti/p/%40556nywdk" target="_blank" rel="noopener">LINEでご相談<span class="ar"></span></a><a class="btn" href="#t2">メールの文面へ<span class="ar"></span></a></div>
       </div>
       <div class="mail rv d1">
         <span class="lbl">MAIL</span>
